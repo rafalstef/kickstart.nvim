@@ -802,6 +802,7 @@ do
       typescriptreact = { 'prettier', 'deno_fmt', 'biome' },
       javascript = { 'prettier', 'deno_fmt', 'biome' },
       javascriptreact = { 'prettier', 'deno_fmt', 'biome' },
+      go = { 'gofmt' },
     },
   }
 
